@@ -1,0 +1,8 @@
+{
+  "store": "CA_1",
+  "items": 300,
+  "min_cost_reduction_pct": 23.63836121176528,
+  "max_cost_reduction_pct": 54.069154347088656,
+  "share_of_scenarios_mip_cheaper": 1.0,
+  "scenarios": 19
+}

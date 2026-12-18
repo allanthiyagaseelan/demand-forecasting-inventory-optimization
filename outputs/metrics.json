@@ -1,0 +1,33 @@
+{
+  "series": 5000,
+  "items": 500,
+  "stores": 10,
+  "holdout_start": "2016-04-25",
+  "horizon_days": 28,
+  "holdout_wrmsse_lgbm": 0.8579001167011926,
+  "holdout_wrmsse_naive": 1.1197957589946061,
+  "wrmsse_improvement_pct": 23.387804444674188,
+  "holdout_rmse_lgbm": 2.0489919185638428,
+  "holdout_rmse_naive": 2.548095941543579,
+  "cv_folds": [
+    {
+      "valid_start": "2016-02-01",
+      "wrmsse_lgbm": 0.9135079324478624,
+      "wrmsse_naive": 1.1684691809913428,
+      "best_iteration": 196
+    },
+    {
+      "valid_start": "2016-02-29",
+      "wrmsse_lgbm": 0.8979481844591635,
+      "wrmsse_naive": 1.1566833766320788,
+      "best_iteration": 160
+    },
+    {
+      "valid_start": "2016-03-28",
+      "wrmsse_lgbm": 0.8634067596549508,
+      "wrmsse_naive": 1.1541666846377383,
+      "best_iteration": 168
+    }
+  ],
+  "trees": 174
+}

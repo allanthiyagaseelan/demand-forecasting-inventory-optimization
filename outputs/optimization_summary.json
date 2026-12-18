@@ -1,0 +1,21 @@
+{
+  "stores": 10,
+  "series": 5000,
+  "optimized_total_cost": 41242.46170034247,
+  "baseline_total_cost": 65831.8941619863,
+  "cost_reduction_pct": 37.351853193133024,
+  "optimized_fill_rate": 0.9258528691283725,
+  "baseline_fill_rate": 0.905518657660777,
+  "params": {
+    "service_level": null,
+    "holding_rate_yr": 0.25,
+    "unit_cost_ratio": 0.65,
+    "stockout_mult": 0.5,
+    "order_cost": 2.0,
+    "capacity_mult": 2.0,
+    "budget_mult": 1.5,
+    "baseline_cover_weeks": 1.5,
+    "time_limit_s": 30.0,
+    "mip_gap": 0.01
+  }
+}

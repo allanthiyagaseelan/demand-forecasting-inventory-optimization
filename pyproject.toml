@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inventory-opt"
+version = "1.0.0"
+description = "LightGBM demand forecasting + OR-Tools mixed-integer reorder optimization on Walmart M5 data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Allan Thiyagaseelan" }]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "lightgbm>=4.0",
+    "ortools>=9.8",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+app = ["streamlit>=1.30"]
+dev = ["pytest>=8.0", "pytest-cov>=4.1", "ruff>=0.4", "pre-commit>=3.6"]
+
+[project.scripts]
+inv-forecast = "inventory_opt.forecast:main"
+inv-optimize = "inventory_opt.optimize:main"
+inv-sensitivity = "inventory_opt.sensitivity:main"
+inv-plots = "inventory_opt.plots:main"
+inv-synthetic = "inventory_opt.synthetic:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 130
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E741"]  # I, L, u follow the inventory-model notation
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
